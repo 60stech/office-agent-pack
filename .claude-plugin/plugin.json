@@ -1,0 +1,22 @@
+{
+  "name": "office-agent-pack",
+  "version": "0.1.0",
+  "description": "Office workflows for Claude Code: email, minutes, quotes, documents, deadlines and privacy checks with human review.",
+  "author": {
+    "name": "60s Tech",
+    "url": "https://60stech.it"
+  },
+  "homepage": "https://github.com/60stech/office-agent-pack",
+  "repository": "https://github.com/60stech/office-agent-pack",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "office",
+    "email",
+    "minutes",
+    "quotes",
+    "documents",
+    "deadlines",
+    "privacy"
+  ]
+}

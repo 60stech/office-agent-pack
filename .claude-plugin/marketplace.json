@@ -1,0 +1,15 @@
+{
+  "name": "60stech",
+  "owner": {
+    "name": "60s Tech",
+    "url": "https://60stech.it"
+  },
+  "plugins": [
+    {
+      "name": "office-agent-pack",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Email, minutes, quotes, documents, deadlines and privacy workflows with human review."
+    }
+  ]
+}
