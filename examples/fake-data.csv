@@ -1,0 +1,4 @@
+name,email,amount
+Mario Example,mario@example.com,120
+Mario Example,mario@example.com,-5
+Anna Example,,80
